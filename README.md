@@ -112,6 +112,15 @@ Avoid    : 1 小时内连续解绑重绑银行卡会把冷却期拉长至 14 天
 
 ## 专题文档索引
 
+### 2026 年 12 月 1 日最新动态与 57 条独立报错排查库（在线图文直读）
+- [AI 订阅与支付报错排查总库（57 条独立报错码自救页：OR-REH-04 / OR-HDT-01 / Card Declined 等）](https://gpt.imzyw.com/errors/)
+- [2026年12月 ChatGPT 与 Codex 额度合并新规解析与省额指南](https://gpt.imzyw.com/guides/chatgpt-codex-shared-pool-dec2026-guide.html)
+- [2026年12月 ChatGPT Go（¥59）vs Plus（¥158）真实差距与选型对比](https://gpt.imzyw.com/guides/chatgpt-go-vs-plus-dec2026-comparison.html)
+- [Claude Fable 5.5 / Pro / Max / Ultra 分级对比与 Claude Code 429 报错排查](https://gpt.imzyw.com/guides/claude-fable-55-ultra-max-429-fix-2026.html)
+- [Gemini 4 Carbon 下放 Google AI Pro：Pro vs Plus/Ultra 区别与 iOS 订阅刷新排查](https://gpt.imzyw.com/guides/gemini-4-carbon-pro-vs-plus-ios-sync-2026.html)
+- [Cursor 并入 The X Subscription（$30 合并包）与 SuperGrok 改版成本账](https://gpt.imzyw.com/guides/cursor-x-subscription-supergrok-billing-2026.html)
+- [2026年12月1日 Notion AI 会议纪要扣积分 + 剪映 SVIP 涨价避坑与平替表](https://gpt.imzyw.com/guides/notion-ai-credits-jianying-svip-dec2026-guide.html)
+
 ### 2026 年 11 月底最新动态与避坑专刊（在线图文直读）
 - [12 月新规后 ChatGPT 怎么选？Go / Plus / Pro 10x / 20x / 50x 额度与人群对照](https://gpt.imzyw.com/guides/chatgpt-go-vs-plus-vs-pro-10x-20x-50x-december-2026/)
 - [Gemini Tasks 定时自动任务怎么用？国内开启条件与 ChatGPT Tasks 实测对比](https://gpt.imzyw.com/guides/gemini-4-tasks-scheduled-automation-china-guide-2026/)
